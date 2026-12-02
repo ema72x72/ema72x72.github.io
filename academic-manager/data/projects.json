@@ -243,15 +243,15 @@
       },
       "snapshot": {
         "stage": "Data Analyses",
-        "status": "Waiting for Coauthors",
-        "progress": "Disposition-effect analyses and paper framing are ongoing. On November 19, the collaborators agreed to prioritize preparing the first written draft of this research paper by the end of 2026. This is a planned draft, not a completed manuscript.",
+        "status": "Waiting for Me",
+        "progress": "A partial working draft is available for initial review, with methodology, figure explanations and additional mechanism checks still being developed.",
         "issue": "Structural selection issues persist in account and position choices, migration, and liquidity needs; fixed effects and alternative specifications do not automatically eliminate them. Do not claim causality or a top-journal contribution unsupported by the research design.",
-        "nextAction": "Prepare the first written disposition-effect paper draft, developing the research storyline and main figures and tables.",
-        "owner": "Lorenzo (initial draft); Emanuele (feedback and critical review)",
-        "milestone": "First disposition-effect paper draft targeted by end-2026 (indicative planning target).",
+        "nextAction": "Emanuele to review the available draft and provide feedback; Lorenzo to complete methodological explanations and requested checks.",
+        "owner": "Emanuele (initial review); Lorenzo (draft and analyses)",
+        "milestone": "First draft review ongoing; follow-up December 14, 2026, 14:30 Europe/Rome; full draft targeted for end of year, not completed.",
         "dueDate": null,
-        "updatedAt": "2026-11-19",
-        "source": "Research planning update, November 19, 2026."
+        "updatedAt": "2026-12-02",
+        "source": "Research planning call, December 2, 2026."
       },
       "actions": [
         {
@@ -387,6 +387,14 @@
           "label": "Disposition-effect paper prioritized for a first draft",
           "summary": "The collaborators agreed to prioritize the disposition-effect paper and target a first written draft by the end of 2026. The draft is not yet complete, and no new empirical findings were reported.",
           "source": "Research planning update, November 19, 2026."
+        },
+        {
+          "id": "neo-dec02-2026-draft-and-mechanisms",
+          "date": "2026-12-02",
+          "type": "research_meeting",
+          "label": "Partial DE draft available for first review",
+          "summary": "The collaborators reviewed the working-draft status, interpretation of trading-duration measures, and outstanding methods and mechanism checks. First-stage written feedback is planned; no completed manuscript is claimed.",
+          "source": "Research meeting, December 2, 2026."
         }
       ],
       "actionHistory": [
@@ -977,15 +985,15 @@
       },
       "snapshot": {
         "stage": "Data Analyses",
-        "status": "Decision Pending",
-        "progress": "Exploratory analyses of minors' trading remain available, but a central publishable contribution has not yet been established. On November 19, Minor Trading was retained as one possible direction for a future paper, with the topic choice still open.",
+        "status": "On Hold",
+        "progress": "The team has placed Minor Trading on hold after reviewing scope and project feasibility. Previous exploratory work is retained; no restart has been agreed.",
         "issue": "The scientific contribution and positioning remain undefined. The team needs to assess whether the existing analyses can support a coherent paper and whether to allocate resources to it rather than alternatives such as payment for order flow, as part of the project priorities to be agreed with Claudia and the team.",
-        "nextAction": "Compare the scientific potential and feasibility of Minor Trading with the alternative research direction before deciding whether to develop a paper.",
-        "owner": "Lorenzo (review); Emanuele and Lorenzo (assessment)",
-        "milestone": "Future-paper topic decision pending; Minor Trading remains an option as of November 19, 2026.",
+        "nextAction": "No current action. Reconsider only if a suitable research question and practical pathway emerge.",
+        "owner": "No active owner while on hold.",
+        "milestone": "Stand-by decision December 2, 2026; no restart date.",
         "dueDate": null,
-        "updatedAt": "2026-11-19",
-        "source": "Research planning update, November 19, 2026."
+        "updatedAt": "2026-12-02",
+        "source": "Research planning decision, December 2, 2026."
       },
       "actions": [
         {
@@ -1122,6 +1130,14 @@
           "label": "Minor Trading remains an option for a future paper",
           "summary": "Minor Trading remains one of the possible research directions for a future paper. No definitive topic selection or development commitment was made at the November 19 discussion.",
           "source": "Research planning update, November 19, 2026."
+        },
+        {
+          "id": "minor-dec02-2026-standby",
+          "date": "2026-12-02",
+          "type": "portfolio_decision",
+          "label": "Minor Trading placed on hold",
+          "summary": "The collaborators agreed to pause the standalone project for now, while retaining historical exploratory analyses for possible later review.",
+          "source": "Research planning call, December 2, 2026."
         }
       ]
     },
@@ -1295,14 +1311,14 @@
       "snapshot": {
         "stage": "Initial Ideas",
         "status": "Decision Pending",
-        "progress": "At the November 24 research discussion, two exploratory directions were identified: investor-category trading around adverse ESG incidents, including buyers of ESG stocks or ETFs; and investment for minors, comparing parents' possible ESG orientation and responses to incidents. Feasibility analyses are planned, with no results established.",
+        "progress": "The team is screening additional candidate questions around ESG controversies, including geographic proximity, comparisons with other financial news and trading linked to index rebalancing. These are exploratory hypotheses, not established findings.",
         "issue": "The questions remain exploratory: feasibility depends on classifying ESG incidents, identifying trading-side investor categories and distinguishing investments made on behalf of minors. No data-access or empirical outcome is confirmed.",
-        "nextAction": "Federico Piazza and Lorenzo Danieli to run preliminary feasibility analyses of ESG incident buyers/sellers and parents' ESG investing for minors, including possible reactions to ESG incidents; review progress at the upcoming research check-in.",
-        "owner": "Federico Piazza · Lorenzo Danieli (exploratory analyses)",
-        "milestone": "ESG/Transaction data catch-up remains scheduled for December 3, 2026, 16:30–17:00 Europe/Rome. An earlier 16:00 start was requested on November 26 but has not been confirmed; this is not an analysis-completion deadline.",
+        "nextAction": "Lorenzo to share the literature overview and help assess the feasibility of candidate controversy-related designs; existing exploratory work with Federico remains pending.",
+        "owner": "Lorenzo (literature and feasibility); Federico and Lorenzo (exploratory analyses)",
+        "milestone": "Next ESG research discussion scheduled for December 3, 2026, at 16:00 Europe/Rome; no analysis deadline agreed.",
         "dueDate": null,
-        "updatedAt": "2026-11-26",
-        "source": "User-confirmed November 24 research discussion; November 26 meeting-time request and Outlook Calendar checked on November 26, 2026."
+        "updatedAt": "2026-12-02",
+        "source": "Research planning call, December 2, 2026."
       },
       "actions": [
         {
@@ -1389,6 +1405,14 @@
           "label": "Earlier follow-up time requested; calendar unchanged",
           "summary": "An earlier start was requested for the December 3 follow-up. The calendar still shows 16:30–17:00 Europe/Rome; the proposed 16:00 time has not been confirmed.",
           "source": "Meeting-time request and Outlook Calendar, November 26, 2026."
+        },
+        {
+          "id": "esg-dec02-2026-controversy-literature-directions",
+          "date": "2026-12-02",
+          "type": "research_meeting",
+          "label": "Further controversy-related research questions explored",
+          "summary": "Potential approaches comparing geographic exposure, ESG versus conventional financial news, and index-driven versus discretionary trading were discussed, subject to future literature and data checks.",
+          "source": "Research meeting, December 2, 2026."
         }
       ]
     }
