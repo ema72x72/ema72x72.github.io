@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedOn": "2026-11-25",
+  "generatedOn": "2026-12-02",
   "projection": "explicit-public-allowlist",
   "sources": {
     "canonical": "ema72x72/academic-manager:data/research-registry-v1.json",
@@ -10,8 +10,8 @@
   "summary": {
     "total": 94,
     "published": 43,
-    "active": 8,
-    "paused": 2,
+    "active": 7,
+    "paused": 3,
     "abandoned": 40,
     "incubating": 1
   },
@@ -2833,12 +2833,12 @@
       "title": "Minor Trading",
       "authors": "Lorenzo Danieli",
       "type": "project",
-      "lifecycle": "active",
+      "lifecycle": "paused",
       "phase": "data_analyses",
       "maxPhase": "data_analyses",
       "year": null,
       "journal": null,
-      "updatedAt": "2026-11-03",
+      "updatedAt": "2026-12-02",
       "summary": "Delegated trading for minors and within-family transmission"
     },
     {
