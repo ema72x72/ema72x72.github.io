@@ -1311,14 +1311,14 @@
       "snapshot": {
         "stage": "Initial Ideas",
         "status": "Decision Pending",
-        "progress": "The team is screening additional candidate questions around ESG controversies, including geographic proximity, comparisons with other financial news and trading linked to index rebalancing. These are exploratory hypotheses, not established findings.",
-        "issue": "The questions remain exploratory: feasibility depends on classifying ESG incidents, identifying trading-side investor categories and distinguishing investments made on behalf of minors. No data-access or empirical outcome is confirmed.",
-        "nextAction": "Lorenzo to share the literature overview and help assess the feasibility of candidate controversy-related designs; existing exploratory work with Federico remains pending.",
-        "owner": "Lorenzo (literature and feasibility); Federico and Lorenzo (exploratory analyses)",
-        "milestone": "Next ESG research discussion scheduled for December 3, 2026, at 16:00 Europe/Rome; no analysis deadline agreed.",
+        "progress": "The December 3 research meeting prioritized two exploratory directions: institutional investor buy/sell responses to ESG controversies and retail investors' subsequent reinvestment or substitution after sales. The parental investing-for-minors avenue is on hold. No data permissions or empirical results have been confirmed.",
+        "issue": "The institutional analysis requires a formal internal data-access authorization request by Lorenzo and Federico, and research feasibility remains contingent on permission and variable coverage. The retail-substitution study also requires appropriate data and identification.",
+        "nextAction": "Lorenzo and Federico to submit an internal request for the data authorization needed for the institutional ESG-incident trading study. In parallel, evaluate the feasibility of retail sellers' subsequent allocation across cash, ESG substitutes and less ESG-oriented assets. The investment-for-minors idea is paused.",
+        "owner": "Lorenzo Danieli · Federico Piazza (data-access request and institutional analysis); research team (retail study design to be allocated)",
+        "milestone": "Two ESG research directions prioritized December 3; internal data-access request is pending with no approval or deadline confirmed.",
         "dueDate": null,
-        "updatedAt": "2026-12-02",
-        "source": "Research planning call, December 2, 2026."
+        "updatedAt": "2026-12-03",
+        "source": "Research project meeting and subsequent clarification, December 3–4, 2026."
       },
       "actions": [
         {
@@ -1344,7 +1344,7 @@
         },
         {
           "id": "esg-retail-transactions-a4",
-          "text": "Explore buying and selling activity by investor category in ESG stocks and ETFs after adverse ESG incidents, especially the composition of buyers.",
+          "text": "Following any required internal data-access approval, investigate institutional investor buying and selling of ESG-affected securities, especially buyers; approval is not yet confirmed.",
           "owner": "Federico Piazza · Lorenzo Danieli",
           "status": "unverified",
           "dueDate": null
@@ -1353,6 +1353,20 @@
           "id": "esg-retail-transactions-a5",
           "text": "Assess parental investments on behalf of minors: investment horizon, possible ESG tilt, and trading responses to ESG incidents.",
           "owner": "Federico Piazza · Lorenzo Danieli",
+          "status": "paused",
+          "dueDate": null
+        },
+        {
+          "id": "esg-retail-transactions-a10",
+          "text": "Lorenzo and Federico to submit an internal data-access authorization request for the proposed institutional ESG-incident analysis; submission and approval are pending.",
+          "owner": "Lorenzo Danieli · Federico Piazza",
+          "status": "unverified",
+          "dueDate": null
+        },
+        {
+          "id": "esg-retail-transactions-a9",
+          "text": "Assess the feasibility of tracking retail investors' allocation after ESG-controversy-related sales: cash, ESG substitutes or less ESG-oriented investments.",
+          "owner": "Research team",
           "status": "unverified",
           "dueDate": null
         }
@@ -1413,6 +1427,22 @@
           "label": "Further controversy-related research questions explored",
           "summary": "Potential approaches comparing geographic exposure, ESG versus conventional financial news, and index-driven versus discretionary trading were discussed, subject to future literature and data checks.",
           "source": "Research meeting, December 2, 2026."
+        },
+        {
+          "id": "esg-retail-transactions-dec03-reallocation-proposal",
+          "date": "2026-12-03",
+          "type": "research_proposal",
+          "label": "Exploratory retail capital reallocation after ESG controversies",
+          "summary": "A possible second direction examines how sellers subsequently allocate capital among cash, ESG alternatives and less ESG-oriented assets. This is a question, not an observed result.",
+          "source": "Research correspondence, December 3, 2026."
+        },
+        {
+          "id": "esg-retail-transactions-dec03-research-focus",
+          "date": "2026-12-03",
+          "type": "research_decision",
+          "label": "ESG team selects two study directions and pauses minors question",
+          "summary": "The research group prioritized institutional trading around controversies and retail capital substitution, while pausing the parents-investing-for-minors proposal. An internal data-access request for the institutional direction must be made before restricted-data analyses.",
+          "source": "Research team meeting and clarification, December 3–4, 2026."
         }
       ]
     }
