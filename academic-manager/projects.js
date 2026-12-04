@@ -25,13 +25,13 @@
         const state=actionState.state(a);
         return '<div class="rp-action rp-action-'+state.group+'"><span class="rp-action-symbol" aria-hidden="true">'+state.symbol+'</span><div><span class="rp-action-state">'+state.label+'</span><div>'+display(a.text)+'</div><small>Owner: '+display(a.owner)+(a.dueDate?' · Original target: '+dateText(a.dueDate):'')+(a.reportedAt?' · Reported: '+dateText(a.reportedAt):'')+'</small></div></div>';
       }).join('')+'</div>';
-      const groups=[['active','To Do & In Progress'],['unverified','Status to Verify'],['completed','Completed'],['superseded','Superseded']];
+      const groups=[['active','To Do & In Progress'],['unverified','Status to Verify'],['paused','Paused'],['completed','Completed'],['superseded','Superseded']];
       return '<h4>Actions & Status</h4>'+(actions.length?groups.map(([key,label])=>{
         const items=actionState.group(actions,key);
         if(!items.length)return '';
-        if(key==='completed'||key==='superseded')return '<details class="rp-action-archive"><summary>'+label+' ('+items.length+')</summary>'+renderActions(items)+'</details>';
+        if(key==='completed'||key==='superseded'||key==='paused')return '<details class="rp-action-archive"><summary>'+label+' ('+items.length+')</summary>'+renderActions(items)+'</details>';
         return '<section class="rp-action-group"><h4>'+label+' ('+items.length+')</h4>'+renderActions(items)+'</section>';
-      }).join(''):'<p>No actions recorded.</p>')+'<p class="rp-muted">Status to verify means completion has not been confirmed. These items are not counted as confirmed open tasks. Completed actions remain available in the collapsed history.</p>';
+      }).join(''):'<p>No actions recorded.</p>')+'<p class="rp-muted">Status to verify means completion has not been confirmed. These items are not counted as confirmed open tasks. Paused actions are excluded from current work but preserved for potential reactivation. Completed actions remain available in the collapsed history.</p>';
     }
     if(key==='history'){
       const sorted=[...events].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));

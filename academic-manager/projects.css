@@ -46,6 +46,8 @@
 #projects .rp-action-completed .rp-action-symbol{background:#e1f3ea;color:#206b4b}
 #projects .rp-action-completed .rp-action-state{color:#206b4b}
 #projects .rp-action-unverified .rp-action-symbol{background:#fff2d6;color:#805d13}
+#projects .rp-action-paused .rp-action-symbol{background:#e8ebf0;color:#58657a}
+#projects .rp-action-paused .rp-action-state{color:#58657a}
 #projects .rp-action-archive{margin-top:20px;padding:14px;background:#f6f8fa;border-radius:10px}
 #projects .rp-action-archive summary{cursor:pointer;font-weight:600}
 #projects .rp-history{border-left:3px solid #8caac3;padding:6px 0 8px 14px;margin:10px 0}

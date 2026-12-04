@@ -11,10 +11,12 @@ test('unverified and missing status are uncertainty, not confirmed open tasks',(
  for(const action of [{status:'unverified'},{},{status:'unexpected'}])assert.equal(state.state(action).group,'unverified');
  assert.equal(state.group([{status:'unverified'}],'active').length,0);
 });
-test('completed and superseded actions are excluded from current work',()=>{
- const actions=['completed','superseded','open','in_progress','blocked','unverified'].map(status=>({status}));
+test('completed, paused and superseded actions are excluded from current work',()=>{
+ const actions=['completed','paused','superseded','open','in_progress','blocked','unverified'].map(status=>({status}));
  assert.equal(state.current(actions).length,4);
  assert.equal(state.group(actions,'completed').length,1);
+ assert.equal(state.group(actions,'paused').length,1);
+ assert.equal(state.state({status:'paused'}).label,'Paused');
  assert.equal(state.group(actions,'active').length,3);
 });
 test('real portfolio uses identical action counts on Home and in project groups',()=>{
@@ -22,7 +24,22 @@ test('real portfolio uses identical action counts on Home and in project groups'
  const all=data.projects.flatMap(p=>p.actions);
  const projectCount=data.projects.reduce((n,p)=>n+state.current(p.actions).length,0);
  assert.equal(projectCount,state.current(all).length);
- assert.equal(all.length,['active','unverified','completed','superseded'].reduce((n,g)=>n+state.group(all,g).length,0));
+ assert.equal(all.length,['active','unverified','paused','completed','superseded'].reduce((n,g)=>n+state.group(all,g).length,0));
+});
+test('ESG minors task is paused, while data-access request remains current',()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,'data','projects.json'),'utf8'));
+ const esg=data.projects.find(p=>p.id==='esg-retail-transactions');
+ assert.ok(esg);
+ const minors=esg.actions.find(a=>a.id==='esg-retail-transactions-a5');
+ const access=esg.actions.find(a=>a.id==='esg-retail-transactions-a10');
+ assert.ok(minors && access);
+ assert.equal(minors.status,'paused');
+ assert.equal(state.state(minors).group,'paused');
+ assert.equal(state.group(esg.actions,'unverified').some(a=>a.id===minors.id),false);
+ assert.equal(state.current(esg.actions).some(a=>a.id===minors.id),false);
+ assert.equal(state.group(esg.actions,'paused').some(a=>a.id===minors.id),true);
+ assert.equal(state.current(esg.actions).some(a=>a.id===access.id),true);
+ assert.match(access.text,/internal data-access authorization request/);
 });
 test('Home highlights important project-level actions without duplicating unverified task lists',()=>{
  const nodes=new Map();

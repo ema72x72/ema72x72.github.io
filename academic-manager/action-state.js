@@ -7,6 +7,7 @@
     in_progress: {group:'active', label:'In progress', symbol:'◐'},
     blocked: {group:'active', label:'Blocked', symbol:'!'},
     unverified: {group:'unverified', label:'Status to verify', symbol:'?'},
+    paused: {group:'paused', label:'Paused', symbol:'⏸'},
     completed: {group:'completed', label:'Completed', symbol:'✓'},
     superseded: {group:'superseded', label:'Superseded', symbol:'–'}
   };
