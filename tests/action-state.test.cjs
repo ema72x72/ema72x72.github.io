@@ -130,3 +130,47 @@ test('compact Home milestones include only documented upcoming dates and real pl
  assert.ok(get('hm-milestones').innerHTML.includes('End 2099'));
  assert.ok(get('hm-milestones').innerHTML.includes('Indicative target'));
 });
+
+
+test('conference circulation counts as Writing, never journal Editorial; real journal submission remains Editorial',()=>{
+ const data=JSON.parse(fs.readFileSync(path.join(root,'data','projects.json'),'utf8'));
+ const remote=data.projects.find(p=>p.id==='remote');
+ const brand=data.projects.find(p=>p.id==='brand');
+ assert.ok(remote&&brand);
+ const map=new Map();
+ const get=id=>{
+   if(!map.has(id))map.set(id,{style:{},textContent:'',innerHTML:'',querySelectorAll:()=>[]});
+   return map.get(id);
+ };
+ const win={AcademicActions:state};
+ vm.runInNewContext(fs.readFileSync(path.join(root,'home-overview.js'),'utf8'),{window:win,document:{getElementById:get},Intl,Date});
+ win.AcademicOverview.render(data,()=>{});
+ const markup=get('hm-pipeline').innerHTML;
+ const categories=Array.from(markup.matchAll(/<span>([^<]+)<\/span><b>(\d+)<\/b>/g),m=>[m[1],Number(m[2])]);
+ assert.equal(categories.find(x=>x[0]==='Writing')[1],2);
+ assert.equal(categories.find(x=>x[0]==='Editorial')[1],1);
+ const time={};
+ vm.runInNewContext(fs.readFileSync(path.join(root,'pipeline-timeline.js'),'utf8'),{window:time,Intl,Date});
+ const timelineNode={innerHTML:'',textContent:''},note={textContent:''};
+ time.AcademicTimeline.render([remote],data.generatedAt,timelineNode,note);
+ assert.ok(!timelineNode.innerHTML.includes('Editorial · 2026-11-18'));
+ assert.ok(!timelineNode.innerHTML.includes('Editorial · 2026-11-18 to'));
+ time.AcademicTimeline.render([brand],data.generatedAt,timelineNode,note);
+ assert.ok(timelineNode.innerHTML.includes('Editorial'));
+});
+test('Home recognizes the explicitly published December 14 research follow-up and scheduled time',()=>{
+ const nodes=new Map();
+ const get=id=>{
+   if(!nodes.has(id))nodes.set(id,{style:{},textContent:'',innerHTML:'',querySelectorAll:()=>[]});
+   return nodes.get(id);
+ };
+ const win={AcademicActions:state};
+ vm.runInNewContext(fs.readFileSync(path.join(root,'home-overview.js'),'utf8'),{window:win,document:{getElementById:get},Intl,Date});
+ const data=JSON.parse(fs.readFileSync(path.join(root,'data','projects.json'),'utf8'));
+ win.AcademicOverview.render(data,()=>{});
+ const markup=get('hm-milestones').innerHTML;
+ assert.ok(markup.includes('Neobrokers'));
+ assert.ok(markup.includes('14 Dec 2026'));
+ assert.ok(markup.includes('14:30'));
+ assert.ok(!markup.includes('ESG &amp; Retail Trading')); // December 3 meeting is past.
+});

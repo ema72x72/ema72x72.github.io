@@ -12,8 +12,8 @@ const phases=[
  {name:'Initial Ideas',test:s=>/Initial Ideas|Exploratory|Idea Stage/i.test(s)},
  {name:'Data Collection',test:s=>/Data Collection/i.test(s)},
  {name:'Data Analyses',test:s=>/Data Analyses|Empirical Design/i.test(s)},
- {name:'Writing',test:s=>/First Draft|Final Draft|Writing|Revision/i.test(s)},
- {name:'Editorial',test:s=>/Submitted|Under Review|Editorial|R&R|Out for conference/i.test(s)}
+ {name:'Writing',test:s=>/First Draft|Final Draft|Writing|Revision|Out for conference/i.test(s)},
+ {name:'Editorial',test:s=>/Submitted|Under Review|Editorial|R&R/i.test(s)}
 ];
 function links(root,open){
  root.querySelectorAll('[data-open-project]').forEach(node=>node.addEventListener('click',event=>{
@@ -80,7 +80,7 @@ function milestoneDate(note,due){
  for(const match of String(note||'').matchAll(dates)){
    const before=note.slice(Math.max(0,match.index-100),match.index).split(/[.;\n]/).at(-1);
    if(/\b(?:as of|completed|recorded|sent|received|reported|updated|requested)\b/i.test(before))continue;
-   if(!/\b(?:scheduled|due|deadline|target(?:ed)?|planned|meeting|catch-up)\b/i.test(before)&&!/\bby\s*$/i.test(before))continue;
+   if(!/\b(?:scheduled|due|deadline|target(?:ed)?|planned|meeting|catch-up|follow-up|check-in|appointment)\b/i.test(before)&&!/\bby\s*$/i.test(before))continue;
    const iso=match[3]+'-'+String(months.indexOf(match[1].toLowerCase())+1).padStart(2,'0')+'-'+String(match[2]).padStart(2,'0');
    const date=new Date(iso+'T12:00:00Z');
    if(!Number.isNaN(date.getTime())&&date.toISOString().slice(0,10)===iso)return iso;
@@ -95,14 +95,22 @@ function meaningfulMilestones(projects){
    if(!note)continue;
    const date=milestoneDate(note,s.dueDate);
    if(date&&date>=now){
-     const isMeeting=/\b(meeting|scheduled|catch-up|call)\b/i.test(note);
+     const isMeeting=/\b(meeting|scheduled|catch-up|call|follow-up|check-in|appointment)\b/i.test(note);
      let description=compactPhrase(note);
+     // Prefer the actual future-event clause over a preceding historical status.
+     if(isMeeting){
+       const clauses=note.split(/[;\n]/).map(part=>part.trim());
+       const match=clauses.find(part=>/\b(meeting|scheduled|catch-up|call|follow-up|check-in|appointment)\b/i.test(part)&&/\b\d{1,2},?\s+20\d{2}\b/.test(part));
+       if(match)description=compactPhrase(match);
+     }
      // A completed historical clause is not part of a future milestone.
      if(/^\b(?:FIRS|earlier|original|completed|recorded)\b/i.test(description)){
        const match=note.match(/(?:Next planned work|Next scheduled|Next target)\s*:\s*([^.;]+)/i);
        if(match)description=match[1].trim();
      }
-     rows.push({p,date,tag:isMeeting?'Meeting':'Dated target',description,weight:0});
+     const timeOfMeeting=isMeeting?description.match(/\b([01]?\d|2[0-3]):[0-5]\d\b/):null;
+     const when=fmt(date)+(timeOfMeeting?' · '+timeOfMeeting[0]:'');
+     rows.push({p,date,when,tag:isMeeting?'Meeting':'Dated target',description,weight:0});
      continue;
    }
    // Explicit forward-looking month or year goals without a fixed day.
@@ -125,7 +133,7 @@ function milestones(projects,open){
  const rows=meaningfulMilestones(projects);
  $('hm-milestones').innerHTML='<div class="hm-compact-milestones">'+(rows.length?rows.map(r=>
    '<a class="hm-compact-milestone" href="#projects" data-open-project="'+e(r.p.id)+'">'+
-   '<span class="hm-compact-when">'+e(r.date?fmt(r.date):r.when||'To be scheduled')+'</span>'+
+   '<span class="hm-compact-when">'+e(r.when||(r.date?fmt(r.date):'To be scheduled'))+'</span>'+
    '<span class="hm-compact-what"><strong>'+e(r.p.title)+'</strong><span>'+e(r.description)+'</span></span>'+
    '<span class="hm-focus-tag '+(r.tag==='Meeting'?'scheduled':'tentative')+'">'+e(r.tag)+'</span></a>'
  ).join(''):'<p class="hm-empty">No upcoming dated or explicitly planned milestones in the current records.</p>')+'</div>'+

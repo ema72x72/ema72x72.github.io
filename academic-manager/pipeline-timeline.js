@@ -12,13 +12,19 @@ function classify(value){
  if(/Initial Ideas/i.test(s))return'idea';
  if(/Data Collection/i.test(s))return'data_collection';
  if(/Data Analyses|Empirical Design/i.test(s))return'data_analyses';
- if(/First Draft|Final Draft|Writing/i.test(s))return'writing';
- if(/Submitted|Under Review|Editorial|Out for conference/i.test(s))return'editorial_process';
+ if(/First Draft|Final Draft|Writing|Out for conference/i.test(s))return'writing';
+ if(/Submitted|Under Review|Editorial/i.test(s))return'editorial_process';
  return null;
 }
 function stageEvidence(event){
  const label=String(event.label||'');
- if(event.type==='submission'&&/\bSubmission to\b/i.test(label))return {phase:'editorial_process',precision:'observed',label};
+ // Conference submissions remain manuscript-writing milestones; only journal
+ // submissions constitute evidence for the Editorial Process.
+ const isConference=/\b(conference|FIRS|Edinburgh|WFA|FRS|Paris Finance Meeting)\b/i.test(label);
+ const isJournal=/\b(journal|Review of Finance|Review of Financial Studies|Management Science|JCF|JBF|JFQA|JFE|RFS)\b/i.test(label);
+ if(event.type==='journal_submission'||(event.type==='submission'&&isJournal&&!isConference)){
+   return {phase:'editorial_process',precision:'observed',label};
+ }
  if(event.type==='draft_received'||event.type==='manuscript'){
    if(/draft|manuscript/i.test(label))return {phase:'writing',precision:'observed',label};
  }
@@ -27,7 +33,10 @@ function stageEvidence(event){
  if(/(?:to|transition to|reclassified as)\s+Data Collection/i.test(label))phase='data_collection';
  else if(/(?:to|transition to|reclassified as)\s+Data Analyses/i.test(label))phase='data_analyses';
  else if(/first draft|final draft|(?:to|transition to)\s+writing/i.test(label))phase='writing';
- else if(/(?:to|transition to)\s+(?:submitted|out for conference)|editorial process/i.test(label))phase='editorial_process';
+ else if(/(?:to|transition to)\s+(?:submitted|journal review)|editorial process/i.test(label))phase='editorial_process';
+ else if(/(?:to|transition to)\s+out for conference/i.test(label)){
+   return {phase:'writing',precision:'observed',label};
+ }
  else if(/(?:to|transition to)\s+initial ideas/i.test(label))phase='idea';
  if(!phase)return null;
  return {phase,precision:/\breclassified\b/i.test(label)?'observed':'transition',label};
