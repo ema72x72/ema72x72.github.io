@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26",
+  "generatedAt": "2026-12-04",
   "dataPolicy": "Public research project summaries. GPT-managed updates only.",
   "source": "Public allowlisted projection of the private Active Projects research registry.",
   "projects": [
@@ -437,10 +437,10 @@
         "issue": "Matching investors, investment vehicles, and ultimate creditors; LSEG covers only part of the sample.",
         "nextAction": "Verify access to the shared pilot materials and the current status of the ten-case analysis; confirm a new pilot-review date if needed.",
         "owner": "Nicoletta · Wilson",
-        "milestone": "The original pilot-review window was November 18–25. Its outcome and any replacement date remain unverified.",
+        "milestone": "Research meeting on Bankruptcy case-study findings scheduled for December 9, 2026, 15:30–16:30 Europe/Rome. Previous pilot-review outcomes remain unverified.",
         "dueDate": null,
-        "updatedAt": "2026-11-26",
-        "source": "Pilot-selection and data-sharing correspondence, October 29, 2026; operational reconciliation, November 26, 2026."
+        "updatedAt": "2026-12-04",
+        "source": "Pilot-selection and data-sharing correspondence, October 29, 2026; operational reconciliation, November 26, 2026. Upcoming meeting time verified against Outlook Calendar on December 4, 2026."
       },
       "actions": [
         {
@@ -545,6 +545,14 @@
           "label": "Pilot sharing distinguished from access and analysis completion",
           "summary": "The record now distinguishes acknowledged data sharing from unverified folder access and pilot completion. The former November 21 day-level deadline was removed because only an indicative November 18–25 review window was documented.",
           "source": "October 29 correspondence reviewed during the November 26, 2026 reconciliation."
+        },
+        {
+          "id": "bank-dec04-2026-meeting-scheduled",
+          "date": "2026-12-04",
+          "type": "meeting_scheduled",
+          "label": "December 9 bankruptcy research meeting confirmed",
+          "summary": "Outlook Calendar confirms a December 9, 2026 Bankruptcy research meeting, 15:30–16:30 Europe/Rome; the meeting is scheduled, not evidence that the pilot was completed.",
+          "source": "Upcoming research meeting date verified in calendar on December 4, 2026."
         }
       ]
     },
@@ -1166,10 +1174,10 @@
         "issue": "Clarify the economic interpretation of publication predictions and the coverage of manuscript-level and author-level data; prediction is not evidence of unobserved journal submissions or acceptance probabilities.",
         "nextAction": "Raju to clarify manuscript–journal prediction outputs and missing historical publication records; Emanuele to review the corrected evidence when available.",
         "owner": "Raju (data and prediction clarification); Emanuele (subsequent review)",
-        "milestone": "First substantive manuscript feedback completed November 19; follow-up clarification pending.",
+        "milestone": "Research meeting with Raju scheduled for December 9, 2026, 11:30–12:15 Europe/Rome. Paper–journal prediction and historical-coverage questions remain open.",
         "dueDate": null,
-        "updatedAt": "2026-11-25",
-        "source": "Research feedback and follow-up, November 19–25, 2026."
+        "updatedAt": "2026-12-04",
+        "source": "Research feedback and follow-up, November 19–25, 2026. Upcoming meeting time verified against Outlook Calendar on December 4, 2026."
       },
       "actions": [
         {
@@ -1293,6 +1301,14 @@
           "label": "Paper–journal prediction and data coverage questions raised",
           "summary": "Clarification was requested on interpreting manuscript-by-journal prediction outputs and reconciling the historical coverage of an illustrative author dataset. Further coauthor feedback is pending.",
           "source": "Research correspondence, November 25, 2026."
+        },
+        {
+          "id": "raju-dec04-2026-meeting-scheduled",
+          "date": "2026-12-04",
+          "type": "meeting_scheduled",
+          "label": "December 9 research meeting with Raju confirmed",
+          "summary": "Outlook Calendar confirms a December 9, 2026 research meeting with Raju, 11:30–12:15 Europe/Rome; the meeting is scheduled, not completed.",
+          "source": "Upcoming research meeting date verified in calendar on December 4, 2026."
         }
       ]
     },
