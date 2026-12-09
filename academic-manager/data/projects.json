@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-09",
   "dataPolicy": "Public research project summaries. GPT-managed updates only.",
   "source": "Public allowlisted projection of the private Active Projects research registry.",
   "projects": [
@@ -433,14 +433,14 @@
       "snapshot": {
         "stage": "Data Collection",
         "status": "On Track",
-        "progress": "Nicoletta selected the ten-case pilot and shared the data on October 29; Wilson acknowledged the sharing and requested folder access. Completion of access setup, case reconstruction and pilot results has not been verified.",
-        "issue": "Matching investors, investment vehicles, and ultimate creditors; LSEG covers only part of the sample.",
-        "nextAction": "Verify access to the shared pilot materials and the current status of the ten-case analysis; confirm a new pilot-review date if needed.",
-        "owner": "Nicoletta · Wilson",
-        "milestone": "Research meeting on Bankruptcy case-study findings scheduled for December 9, 2026, 15:30–16:30 Europe/Rome. Previous pilot-review outcomes remain unverified.",
+        "progress": "The December 9 Chapter 11 pilot review covered nine of ten selected cases and supported the feasibility of linking equity and creditor records. The team agreed to extend the standardized collection. Matching, ownership attribution and pre-filing overlap still require validation; no research mechanism or final results have been established.",
+        "issue": "Confirm matching at the level of the individual fund rather than only an affiliated manager or group, establish contemporaneous pre-filing exposure, reconcile equity position dates with reporting dates and account for partially identified creditors.",
+        "nextAction": "Wilson to begin expanding the standardized case collection. Nicoletta and Wilson will examine equity holdings and reporting dates against debt claims, while the team defines reproducible matching and timing criteria and reconciles provisional pilot tables.",
+        "owner": "Wilson (case collection); Nicoletta and Wilson (equity timing checks); research team (matching rules)",
+        "milestone": "Pilot reviewed December 9, 2026. Follow-up proposed for January 12, 2027, around 15:30 Europe/Rome; invitation and exact time remain to be confirmed.",
         "dueDate": null,
-        "updatedAt": "2026-12-04",
-        "source": "Pilot-selection and data-sharing correspondence, October 29, 2026; operational reconciliation, November 26, 2026. Upcoming meeting time verified against Outlook Calendar on December 4, 2026."
+        "updatedAt": "2026-12-09",
+        "source": "Research team meeting summary, December 9, 2026."
       },
       "actions": [
         {
@@ -452,16 +452,44 @@
         },
         {
           "id": "bankruptcy-a2",
-          "text": "Analyze ten cases and reconstruct equity–debt overlap.",
+          "text": "Reconcile the nine reviewed pilot cases, clarify the case with missing source documents and validate equity-creditor matches and timing.",
           "owner": "Wilson",
-          "status": "unverified",
+          "status": "in_progress",
           "dueDate": null
         },
         {
           "id": "bankruptcy-a3",
-          "text": "Assess the feasibility of extending the sample.",
-          "owner": "Team",
-          "status": "unverified",
+          "text": "Begin the agreed extension of standardized Chapter 11 case-document collection; final sample coverage remains to be determined.",
+          "owner": "Wilson",
+          "status": "open",
+          "dueDate": null
+        },
+        {
+          "id": "bankruptcy-a4",
+          "text": "Review equity holding and reporting dates against contemporaneous debt-holder identities and pre-filing positions.",
+          "owner": "Nicoletta Marinelli · Wilson Pereira",
+          "status": "open",
+          "dueDate": null
+        },
+        {
+          "id": "bankruptcy-a5",
+          "text": "Agree reproducible rules for investor identity, timing and ambiguous equity-creditor matches.",
+          "owner": "Research team",
+          "status": "open",
+          "dueDate": null
+        },
+        {
+          "id": "bankruptcy-a6",
+          "text": "Validate the preliminary case-study tables and match classifications against the original presentation.",
+          "owner": "Wilson Pereira · research team",
+          "status": "open",
+          "dueDate": null
+        },
+        {
+          "id": "bankruptcy-a7",
+          "text": "Arrange the proposed January 12, 2027 research meeting and circulate the transcript when available.",
+          "owner": "Wilson Pereira",
+          "status": "open",
           "dueDate": null
         }
       ],
@@ -553,6 +581,14 @@
           "label": "December 9 bankruptcy research meeting confirmed",
           "summary": "Outlook Calendar confirms a December 9, 2026 Bankruptcy research meeting, 15:30–16:30 Europe/Rome; the meeting is scheduled, not evidence that the pilot was completed.",
           "source": "Upcoming research meeting date verified in calendar on December 4, 2026."
+        },
+        {
+          "id": "bankruptcy-dec09-2026-collection-extension-decision",
+          "date": "2026-12-09",
+          "type": "research_decision",
+          "label": "Extend standardized Chapter 11 case collection",
+          "summary": "Following the pilot feasibility review, the research group agreed to expand standardized collection while verifying investor matching and the timing of equity and debt exposures. The scientific phase remains Data Collection.",
+          "source": "Chapter 11 research meeting, December 9, 2026."
         }
       ]
     },
