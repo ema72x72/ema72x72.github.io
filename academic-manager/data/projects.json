@@ -965,7 +965,7 @@
         "nextAction": "Integrate responsible GEV members, reviewer roles and author distances into the evaluation dataset so the score and retention models can be rerun.",
         "owner": "Luca",
         "milestone": "Follow-up meeting scheduled for December 28, 2026, 09:00 Europe/Rome.",
-        "dueDate": "2026-12-28",
+        "dueDate": null,
         "updatedAt": "2026-12-17",
         "source": "December 17 research meeting and preliminary analysis review."
       },
