@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-17",
   "dataPolicy": "Public research project summaries. GPT-managed updates only.",
   "source": "Public allowlisted projection of the private Active Projects research registry.",
   "projects": [
@@ -960,21 +960,63 @@
       "snapshot": {
         "stage": "Data Analyses",
         "status": "Waiting for Coauthors",
-        "progress": "Network reconstructed: 12,615 individuals, 25,549 coauthorship ties, and 67 communities.",
-        "issue": "Measure actual reviewer–author connections rather than only institutional proximity.",
-        "nextAction": "Receive the dataset with the new network variable and verified code to begin regressions.",
+        "progress": "Initial analyses of the VQR 2015–2019 evaluation data were presented. The team agreed to verify the estimates and distinguish external reviewers from the GEV panel members responsible for the final assessment.",
+        "issue": "Distinguish reviewer roles and direct assessment from external assignment, and check sensitivity to the timing of coauthorship links.",
+        "nextAction": "Integrate responsible GEV members, reviewer roles and author distances into the evaluation dataset so the score and retention models can be rerun.",
         "owner": "Luca",
-        "milestone": "Network dataset; delivery date not specified.",
-        "dueDate": null,
-        "updatedAt": "2026-10-19",
-        "source": "Luca's October 18 network update and Emanuele's October 19 feedback; dataset delivery not confirmed."
+        "milestone": "Follow-up meeting scheduled for December 28, 2026, 09:00 Europe/Rome.",
+        "dueDate": "2026-12-28",
+        "updatedAt": "2026-12-17",
+        "source": "December 17 research meeting and preliminary analysis review."
       },
       "actions": [
         {
           "id": "favoritism-a1",
           "text": "Validate the code and share the dataset.",
           "owner": "Luca",
-          "status": "unverified",
+          "status": "superseded",
+          "dueDate": null
+        },
+        {
+          "id": "favoritism-integrate-gev-20261217",
+          "text": "Integrate and validate GEV responsibilities, external review roles and author distances in the product dataset.",
+          "owner": "Luca",
+          "status": "open",
+          "dueDate": null
+        },
+        {
+          "id": "favoritism-network-cutoffs-20261217",
+          "text": "Rebuild the coauthorship network with alternative publication cutoffs and compare coverage and distances (2022 proposed, with 2019 and 2024 sensitivity checks).",
+          "owner": "Luca",
+          "status": "open",
+          "dueDate": null
+        },
+        {
+          "id": "favoritism-score-models-20261217",
+          "text": "Verify the analysis code and rerun score models, starting with pairs of external reviewers and then distinguishing GEV roles and distance interactions.",
+          "owner": "Emanuele",
+          "status": "blocked",
+          "dueDate": null
+        },
+        {
+          "id": "favoritism-retention-probit-20261217",
+          "text": "Estimate a first-stage probit of direct assessment by GEV members as a function of distance, then assess whether a second stage is warranted.",
+          "owner": "Emanuele",
+          "status": "blocked",
+          "dueDate": null
+        },
+        {
+          "id": "favoritism-gev-heterogeneity-20261217",
+          "text": "Explore heterogeneity in direct-assessment patterns across GEV members.",
+          "owner": "Luca",
+          "status": "open",
+          "dueDate": null
+        },
+        {
+          "id": "favoritism-consensus-20261217",
+          "text": "Compare products with identifiable consensus groups with other products, subject to reliable coding.",
+          "owner": "To be assigned",
+          "status": "open",
           "dueDate": null
         }
       ],
@@ -1012,6 +1054,30 @@
           "label": "Awaiting network variables to start regressions",
           "summary": "Emanuele thanked Luca for reconstructing the networks and suggested starting regressions once the new variables are available and verified. The message does not confirm that the dataset has already been delivered.",
           "source": "Emanuele email, 'Re: Our project', October 19, 2026"
+        },
+        {
+          "id": "favoritism-preliminary-20261216",
+          "date": "2026-12-16",
+          "type": "empirical_development",
+          "label": "Preliminary VQR score analyses prepared",
+          "summary": "Initial score and reviewer-distance analyses were prepared for discussion; validation and robustness checks are pending.",
+          "source": "Preliminary analysis review"
+        },
+        {
+          "id": "favoritism-methods-20261217",
+          "date": "2026-12-17",
+          "type": "team_feedback",
+          "label": "GEV roles and reviewer assignment analyses agreed",
+          "summary": "The team agreed to add the responsible GEV members and distinguish direct assessments from external reviews before rerunning score models and testing reviewer assignment. Alternative network dates and consensus-group comparisons were discussed.",
+          "source": "December 17 research meeting"
+        },
+        {
+          "id": "favoritism-meeting-20261228",
+          "date": "2026-12-17",
+          "type": "meeting_scheduled",
+          "label": "December 28 research meeting scheduled",
+          "summary": "Follow-up meeting scheduled for December 28, 2026, 09:00 Europe/Rome.",
+          "source": "December 17 research meeting"
         }
       ]
     },
