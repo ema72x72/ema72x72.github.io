@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-31",
   "dataPolicy": "Public research project summaries. GPT-managed updates only.",
   "source": "Public allowlisted projection of the private Active Projects research registry.",
   "projects": [
@@ -959,15 +959,15 @@
       },
       "snapshot": {
         "stage": "Data Analyses",
-        "status": "Waiting for Coauthors",
-        "progress": "Initial analyses of the VQR 2015–2019 evaluation data were presented. The team agreed to verify the estimates and distinguish external reviewers from the GEV panel members responsible for the final assessment.",
-        "issue": "Distinguish reviewer roles and direct assessment from external assignment, and check sensitivity to the timing of coauthorship links.",
-        "nextAction": "Integrate responsible GEV members, reviewer roles and author distances into the evaluation dataset so the score and retention models can be rerun.",
-        "owner": "Luca",
-        "milestone": "Follow-up meeting scheduled for December 28, 2026, 09:00 Europe/Rome.",
+        "status": "On Track",
+        "progress": "The team reviewed updated VQR score and reviewer-assignment analyses using a coauthorship network cut off in 2022. The preliminary patterns vary by outlet group and academic field. The team is examining those differences and the role of evaluator characteristics.",
+        "issue": "Assess how academic field and evaluator characteristics relate to scores and assignment decisions. The interpretation of the preliminary estimates remains open.",
+        "nextAction": "Compare the score and assignment models across academic fields and build a publication-based measure of evaluator quality.",
+        "owner": "Emanuele · Luca",
+        "milestone": "Follow-up meeting scheduled for January 13, 2027, 09:00 Europe/Rome.",
         "dueDate": null,
-        "updatedAt": "2026-12-17",
-        "source": "December 17 research meeting and preliminary analysis review."
+        "updatedAt": "2026-12-31",
+        "source": "December 31 research meeting."
       },
       "actions": [
         {
@@ -981,43 +981,64 @@
           "id": "favoritism-integrate-gev-20261217",
           "text": "Integrate and validate GEV responsibilities, external review roles and author distances in the product dataset.",
           "owner": "Luca",
-          "status": "open",
+          "status": "in_progress",
           "dueDate": null
         },
         {
           "id": "favoritism-network-cutoffs-20261217",
           "text": "Rebuild the coauthorship network with alternative publication cutoffs and compare coverage and distances (2022 proposed, with 2019 and 2024 sensitivity checks).",
           "owner": "Luca",
-          "status": "open",
+          "status": "in_progress",
           "dueDate": null
         },
         {
           "id": "favoritism-score-models-20261217",
           "text": "Verify the analysis code and rerun score models, starting with pairs of external reviewers and then distinguishing GEV roles and distance interactions.",
           "owner": "Emanuele",
-          "status": "blocked",
+          "status": "in_progress",
           "dueDate": null
         },
         {
           "id": "favoritism-retention-probit-20261217",
           "text": "Estimate a first-stage probit of direct assessment by GEV members as a function of distance, then assess whether a second stage is warranted.",
           "owner": "Emanuele",
-          "status": "blocked",
+          "status": "in_progress",
           "dueDate": null
         },
         {
           "id": "favoritism-gev-heterogeneity-20261217",
           "text": "Explore heterogeneity in direct-assessment patterns across GEV members.",
           "owner": "Luca",
-          "status": "open",
+          "status": "unverified",
           "dueDate": null
         },
         {
           "id": "favoritism-consensus-20261217",
           "text": "Compare products with identifiable consensus groups with other products, subject to reliable coding.",
           "owner": "To be assigned",
-          "status": "open",
+          "status": "blocked",
           "dueDate": null
+        },
+        {
+          "id": "favoritism-ssd-models-20261231",
+          "owner": "Emanuele",
+          "status": "open",
+          "dueDate": null,
+          "text": "Compare score and reviewer-assignment models across fields and examine how the proximity association varies."
+        },
+        {
+          "id": "favoritism-reviewer-quality-data-20261231",
+          "owner": "Luca",
+          "status": "open",
+          "dueDate": null,
+          "text": "Assemble publication histories and outlet information to develop a measure of evaluator quality."
+        },
+        {
+          "id": "favoritism-international-centrality-20261231",
+          "owner": "Luca",
+          "status": "open",
+          "dueDate": null,
+          "text": "Explore the feasibility of comparing international and within-field research-network centrality."
         }
       ],
       "events": [
@@ -1078,6 +1099,30 @@
           "label": "December 28 research meeting scheduled",
           "summary": "Follow-up meeting scheduled for December 28, 2026, 09:00 Europe/Rome.",
           "source": "December 17 research meeting"
+        },
+        {
+          "id": "favoritism-results-20261231",
+          "date": "2026-12-31",
+          "type": "empirical_development",
+          "label": "Updated VQR score and assignment analyses reviewed",
+          "summary": "The team reviewed updated score and assignment analyses using a dated coauthorship network and identified follow-up comparisons by academic field and evaluator characteristics.",
+          "source": "December 31 research meeting"
+        },
+        {
+          "id": "favoritism-next-steps-20261231",
+          "date": "2026-12-31",
+          "type": "team_feedback",
+          "label": "Field-level analyses and evaluator-quality work agreed",
+          "summary": "The team agreed to compare results across academic fields, assemble publication-based measures of evaluator quality and assess whether international network measures are feasible.",
+          "source": "December 31 research meeting"
+        },
+        {
+          "id": "favoritism-meeting-20270113",
+          "date": "2026-12-31",
+          "type": "meeting_scheduled",
+          "label": "January 13 research meeting scheduled",
+          "summary": "Follow-up meeting scheduled for January 13, 2027, 09:00 Europe/Rome.",
+          "source": "December 31 research meeting"
         }
       ]
     },
